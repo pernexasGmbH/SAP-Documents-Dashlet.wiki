@@ -1,12 +1,10 @@
-Welcome to the SAP-Documents-Dashlet wiki!
+## Welcome to the SAP-Documents-Dashlet wiki!
+With this addon each user in Alfresco is able to see the latest documents from SAP already in their dashboards. Based on some filter criterias, it is possible to return different results of the linked documents. Also, the user is able to filter for its own documents.
 
-How does it look like?
+## How does it look like?
 
 ![](http://www.connexas.eu/images/github_connexas-sap-dashlet_1.png)
 
-What is the benefit?
-Because each user can include the dashlet to it's own dashboard, he is able to see the latest documents that are linked to SAP. Based on the filter selection the user is able to change the results as desired.
-
-Configuration
+## Configuration
 
 ![](http://www.connexas.eu/images/github_connexas-sap-dashlet_2.png)
