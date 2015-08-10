@@ -1,1 +1,1 @@
-connexas.eu - Certified for linking SAP to Alfresco!
+[connexas.eu](http://www.connexas.eu)- Certified for linking SAP to Alfresco!
