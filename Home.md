@@ -1,5 +1,6 @@
 ### Welcome to the SAP-Documents-Dashlet wiki!
-This addon offers the possibility to display a list of documents that are linked to SAP. Based on some filter criterias, it is possible to return different results of the linked documents. Also, the user is able to filter for its own documents.
+This complimentary addon for connexas offers the possibility to view all documents that are linked to SAP quickly. 
+Based on filter criterias, it is possible to return different results of the linked documents (i.e. results related to content-type). In addition, the user is able to filter for his own documents.
 
 ### How does it look like?
 
