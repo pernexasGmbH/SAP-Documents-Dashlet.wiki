@@ -1,4 +1,5 @@
-# connexas
+# Alfresco - SAP
+All about the certified Alfresco-SAP integration.
 [connexas Website](http://connexas.eu)<br/>
 [connexas Pricing](http://connexas.eu/pricing)<br/>
 [connexas Partner](http://connexas.eu/partner)<br/>
