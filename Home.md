@@ -6,6 +6,7 @@ Based on filter criterias, it is possible to return different results of the lin
 
 ![](http://www.connexas.eu/images/github_connexas-sap-dashlet_1.png)
 
+You are now able to open the "connexas Administration Panel" with the icon.
 ### Configuration
 
 ![](http://www.connexas.eu/images/github_connexas-sap-dashlet_2.png)
